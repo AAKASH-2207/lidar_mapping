@@ -1,0 +1,9 @@
+[submodule "livox_ws"]
+	path = livox_ws
+	url = git@github.com:AAKASH-2207/livox_ws.git
+[submodule "fastlio_ws"]
+	path = fastlio_ws
+	url = git@github.com:AAKASH-2207/fastlio_ws.git
+[submodule "ros_imu_ws"]
+	path = ros_imu_ws
+	url = git@github.com:AAKASH-2207/ros_imu_ws.git
